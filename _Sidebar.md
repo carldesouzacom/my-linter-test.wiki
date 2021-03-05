@@ -1,8 +1,8 @@
 <ul>
-  <li>Top level page
+  <li>Pages
     <ul>
-      <li>Sub-page</li>
-      <li>Sub-page two</li>
+      <li>[Page 2](https://github.com/carldesouzacom/my-linter-test/wiki/Page-2)</li>
+      <li>[Page 3](https://github.com/carldesouzacom/my-linter-test/wiki/Page-3)</li>
     </ul>
 </li>
 </ul>
